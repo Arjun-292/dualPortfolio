@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "version": 4.5,
+    "type": "Object",
+    "generator": "Custom Script"
+  },
+  "geometries": [
+    {
+      "uuid": "person-geometry",
+      "type": "BufferGeometry"
+    }
+  ],
+  "materials": [
+    {
+      "uuid": "person-material",
+      "type": "MeshStandardMaterial",
+      "color": 16777215,
+      "metalness": 0.3,
+      "roughness": 0.7,
+      "map": "person-texture"
+    }
+  ],
+  "textures": [
+    {
+      "uuid": "person-texture",
+      "name": "person-texture",
+      "image": "textures/person_texture.jpg"
+    }
+  ],
+  "images": [
+    {
+      "uuid": "person-image",
+      "url": "textures/person_texture.jpg"
+    }
+  ],
+  "object": {
+    "uuid": "person-mesh",
+    "type": "Mesh",
+    "name": "PersonModel",
+    "geometry": "person-geometry",
+    "material": "person-material",
+    "position": [0, 0, 0],
+    "rotation": [0, 0, 0],
+    "scale": [1, 1, 1]
+  }
+}
